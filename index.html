@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lingutla Rahul — Software Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-bar"></div>
+      <div class="loader-text">INITIALIZING<span class="dots">...</span></div>
+      <div class="loader-percent" id="loaderPercent">0%</div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>LR<span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link" data-section="00">HOME</a></li>
+      <li><a href="#about" class="nav-link" data-section="01">ABOUT</a></li>
+      <li><a href="#skills" class="nav-link" data-section="02">SKILLS</a></li>
+      <li><a href="#experience" class="nav-link" data-section="03">EXPERIENCE</a></li>
+      <li><a href="#projects" class="nav-link" data-section="04">PROJECTS</a></li>
+      <li><a href="#contact" class="nav-link" data-section="05">CONTACT</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <div class="hero-tag glitch-text" data-text="// SOFTWARE ENGINEER">//&nbsp;SOFTWARE ENGINEER</div>
+      <h1 class="hero-name">
+        <span class="name-line" data-text="LINGUTLA">LINGUTLA</span>
+        <span class="name-line accent" data-text="RAHUL">RAHUL</span>
+      </h1>
+      <p class="hero-sub">Designing scalable solutions · Building digital experiences · Crafting clean code</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">
+          <span class="btn-text">VIEW WORK</span>
+          <span class="btn-glow"></span>
+        </a>
+        <a href="#contact" class="btn btn-secondary">CONTACT ME</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="5">0</span>
+          <span class="stat-label">TECH STACKS</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="2">0</span>
+          <span class="stat-label">PROJECTS</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">CERTIFICATIONS</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hex-ring ring-1"></div>
+      <div class="hex-ring ring-2"></div>
+      <div class="hex-ring ring-3"></div>
+      <div class="hero-avatar">
+        <div class="avatar-inner">
+          <span class="avatar-initials">LR</span>
+        </div>
+        <div class="avatar-scan"></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about section" id="about">
+    <div class="section-label">01 / ABOUT</div>
+    <div class="container">
+      <h2 class="section-title">WHO I AM<span class="title-accent">_</span></h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-intro">Motivated and detail-oriented <span class="highlight">Software Engineer</span> skilled in designing, building, testing, and implementing scalable software solutions.</p>
+          <p>Eager to apply strong analytical, problem-solving, and communication skills to deliver high-quality code that meets business and performance requirements.</p>
+          <p>Committed to <span class="highlight">continuous learning</span>, automation, and delivering technology solutions that improve client outcomes.</p>
+          <div class="about-info">
+            <div class="info-row"><span class="info-label">LOCATION</span><span class="info-val">Bengaluru, India</span></div>
+            <div class="info-row"><span class="info-label">EMAIL</span><span class="info-val">lingutlarahul70321@gmail.com</span></div>
+            <div class="info-row"><span class="info-label">PHONE</span><span class="info-val">+91 6305748584</span></div>
+            <div class="info-row"><span class="info-label">EDUCATION</span><span class="info-val">B.Tech CSE · CGPA 7.8</span></div>
+          </div>
+        </div>
+        <div class="about-visual reveal">
+          <div class="code-block">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-filename">rahul.json</span>
+            </div>
+            <pre class="code-content"><code id="typedCode"></code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="skills section" id="skills">
+    <div class="section-label">02 / SKILLS</div>
+    <div class="container">
+      <h2 class="section-title">ARSENAL<span class="title-accent">_</span></h2>
+      <div class="skills-categories">
+        <div class="skill-cat reveal">
+          <div class="cat-header">
+            <div class="cat-icon">⟨/⟩</div>
+            <h3>LANGUAGES</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">C#</span>
+            <span class="tag">Java</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-row"><span>Java</span><div class="bar"><div class="bar-fill" data-w="85"></div></div><span>85%</span></div>
+            <div class="skill-bar-row"><span>C#</span><div class="bar"><div class="bar-fill" data-w="78"></div></div><span>78%</span></div>
+            <div class="skill-bar-row"><span>JavaScript</span><div class="bar"><div class="bar-fill" data-w="80"></div></div><span>80%</span></div>
+          </div>
+        </div>
+        <div class="skill-cat reveal">
+          <div class="cat-header">
+            <div class="cat-icon">⬡</div>
+            <h3>FRAMEWORKS</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag active">.NET</span>
+            <span class="tag active">Spring Boot</span>
+            <span class="tag">J2EE</span>
+            <span class="tag">JDBC</span>
+            <span class="tag active">ReactJS</span>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-row"><span>Spring Boot</span><div class="bar"><div class="bar-fill" data-w="82"></div></div><span>82%</span></div>
+            <div class="skill-bar-row"><span>ReactJS</span><div class="bar"><div class="bar-fill" data-w="75"></div></div><span>75%</span></div>
+            <div class="skill-bar-row"><span>.NET</span><div class="bar"><div class="bar-fill" data-w="70"></div></div><span>70%</span></div>
+          </div>
+        </div>
+        <div class="skill-cat reveal">
+          <div class="cat-header">
+            <div class="cat-icon">◈</div>
+            <h3>DATABASE & TOOLS</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">SQL</span>
+            <span class="tag active">REST APIs</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-row"><span>MySQL</span><div class="bar"><div class="bar-fill" data-w="80"></div></div><span>80%</span></div>
+            <div class="skill-bar-row"><span>REST APIs</span><div class="bar"><div class="bar-fill" data-w="88"></div></div><span>88%</span></div>
+            <div class="skill-bar-row"><span>Git/GitHub</span><div class="bar"><div class="bar-fill" data-w="75"></div></div><span>75%</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section class="experience section" id="experience">
+    <div class="section-label">03 / EXPERIENCE</div>
+    <div class="container">
+      <h2 class="section-title">EXPERIENCE<span class="title-accent">_</span></h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-line"></div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div>
+                <h3 class="job-title">Backend Developer</h3>
+                <span class="company">Lamincap Technologies</span>
+              </div>
+              <div class="job-period">
+                <span>Mar 2025</span>
+                <span class="period-divider">→</span>
+                <span>Aug 2025</span>
+              </div>
+            </div>
+            <ul class="job-points">
+              <li>Designed and developed backend modules using <span class="highlight">Java, Spring Boot, and JDBC</span> aligned with functional and business requirements.</li>
+              <li>Built and integrated <span class="highlight">REST APIs</span>, ensuring high performance and seamless communication between frontend and backend.</li>
+              <li>Followed <span class="highlight">SDLC practices</span> — requirement analysis, implementation, testing, and deployment support.</li>
+              <li>Worked in a collaborative environment to deliver production-ready code with ownership and accountability.</li>
+            </ul>
+            <div class="card-tags">
+              <span>Java</span><span>Spring Boot</span><span>JDBC</span><span>REST API</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="certs-section reveal">
+        <h3 class="certs-heading">CERTIFICATIONS</h3>
+        <div class="certs-grid">
+          <div class="cert-card">
+            <div class="cert-icon">Ⓜ</div>
+            <div class="cert-info">
+              <span class="cert-name">Programming in C#</span>
+              <span class="cert-issuer">Microsoft</span>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon">G</div>
+            <div class="cert-info">
+              <span class="cert-name">Google AI Essentials</span>
+              <span class="cert-issuer">Coursera</span>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon">Az</div>
+            <div class="cert-info">
+              <span class="cert-name">Azure AI & Document Intelligence</span>
+              <span class="cert-issuer">Microsoft</span>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon">HR</div>
+            <div class="cert-info">
+              <span class="cert-name">SQL Advanced</span>
+              <span class="cert-issuer">HackerRank</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="projects section" id="projects">
+    <div class="section-label">04 / PROJECTS</div>
+    <div class="container">
+      <h2 class="section-title">PROJECTS<span class="title-accent">_</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" data-index="01">
+          <div class="project-num">01</div>
+          <div class="project-header">
+            <div class="project-glow"></div>
+            <h3 class="project-name">Live Chat Application</h3>
+            <div class="project-status">
+              <span class="status-dot"></span> LIVE
+            </div>
+          </div>
+          <p class="project-desc">A complete real-time messaging system enabling instant communication between users with authentication, chat history, and dynamic UI.</p>
+          <div class="project-features">
+            <div class="feature"><span>⟶</span> Real-time WebSocket messaging</div>
+            <div class="feature"><span>⟶</span> User authentication system</div>
+            <div class="feature"><span>⟶</span> Live chat history & dynamic UI</div>
+            <div class="feature"><span>⟶</span> Concurrent user optimization</div>
+          </div>
+          <div class="project-stack">
+            <span>ReactJS</span>
+            <span>Node.js</span>
+            <span>WebSocket</span>
+            <span>JavaScript</span>
+            <span>MongoDB</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-index="02">
+          <div class="project-num">02</div>
+          <div class="project-header">
+            <div class="project-glow"></div>
+            <h3 class="project-name">Laundry Service App</h3>
+            <div class="project-status">
+              <span class="status-dot"></span> BUILT
+            </div>
+          </div>
+          <p class="project-desc">Full-stack laundry management platform enabling customers to schedule pick-up & delivery with automated real-time status tracking.</p>
+          <div class="project-features">
+            <div class="feature"><span>⟶</span> Schedule laundry pick-up & delivery</div>
+            <div class="feature"><span>⟶</span> Automated status tracking</div>
+            <div class="feature"><span>⟶</span> Order & driver logistics management</div>
+            <div class="feature"><span>⟶</span> Admin dashboard with REST APIs</div>
+          </div>
+          <div class="project-stack">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>MySQL</span>
+            <span>ReactJS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact section" id="contact">
+    <div class="section-label">05 / CONTACT</div>
+    <div class="container">
+      <h2 class="section-title">REACH OUT<span class="title-accent">_</span></h2>
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <p class="contact-intro">Ready to collaborate or have an opportunity? Let's build something great together.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon">✉</div>
+              <div>
+                <span class="c-label">EMAIL</span>
+                <a href="mailto:lingutlarahul70321@gmail.com" class="c-val">lingutlarahul70321@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✆</div>
+              <div>
+                <span class="c-label">PHONE</span>
+                <a href="tel:+916305748584" class="c-val">+91 6305748584</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">◎</div>
+              <div>
+                <span class="c-label">LOCATION</span>
+                <span class="c-val">Bengaluru, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>NAME</label>
+                <input type="text" placeholder="Your name" class="form-input"/>
+              </div>
+              <div class="form-group">
+                <label>EMAIL</label>
+                <input type="email" placeholder="your@email.com" class="form-input"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>SUBJECT</label>
+              <input type="text" placeholder="What's this about?" class="form-input"/>
+            </div>
+            <div class="form-group">
+              <label>MESSAGE</label>
+              <textarea placeholder="Tell me about your project..." class="form-input" rows="5"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <span class="btn-text">SEND MESSAGE</span>
+              <span class="btn-glow"></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><span class="logo-bracket">[</span>LR<span class="logo-bracket">]</span></div>
+      <p class="footer-copy">© 2025 Lingutla Rahul · Built with passion & code</p>
+      <div class="footer-line"></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
